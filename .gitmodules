@@ -1,0 +1,6 @@
+[submodule "Gonzales/Flutter-1"]
+	path = Gonzales/Flutter-1
+	url = https://github.com/v2ies/Calculator.git
+[submodule "Francia/Flutter-1"]
+	path = Francia/Flutter-1
+	url = https://github.com/jwayne0105/Flutter-1.git
